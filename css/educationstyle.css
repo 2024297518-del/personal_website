@@ -1,0 +1,139 @@
+/* EDUCATION PAGE */
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* PAGE HEADING */
+
+.education-heading {
+    text-align: center;
+    font-size: 35px;
+    color: navy;
+    margin-top: 40px;
+}
+
+.education-description {
+    text-align: center;
+    font-size: 16px;
+    margin: 15px 20px 35px;
+    color: #444;
+}
+
+/* EDUCATION SECTION */
+
+.education-section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 30px;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.education-section h2 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 25px;
+}
+
+/* EDUCATION TABLE */
+
+.education-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.education-table th {
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.education-table td {
+    border: 1px solid #ddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.education-table tr:nth-child(even) {
+    background-color: #eaf6ff;
+}
+
+.education-table tr:hover {
+    background-color: #d6ecff;
+}
+
+/* ACHIEVEMENT SECTION */
+
+.achievement-section {
+    margin: 40px auto;
+    width: 85%;
+}
+
+.achievement-section h2 {
+    text-align: center;
+    color: navy;
+    margin-bottom: 25px;
+}
+
+/* ACHIEVEMENT CARDS */
+
+.achievement-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.achievement-card {
+    background-color: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.achievement-card h3 {
+    color: navy;
+    margin-bottom: 15px;
+}
+
+.achievement-card p {
+    line-height: 1.7;
+    color: #555;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .education-section {
+        width: 95%;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .education-table {
+        min-width: 600px;
+    }
+
+    .education-heading {
+        font-size: 28px;
+    }
+
+    .achievement-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .achievement-card {
+        width: 90%;
+    }
+
+}

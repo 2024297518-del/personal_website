@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gallerystyle.css">
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav>
+
+            <h2 class="logo">My Personal Website</h2>
+
+            <ul>
+                <li><a href="indeks.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- GALLERY SECTION -->
+
+    <main>
+
+        <h1 class="gallery-heading">My Gallery</h1>
+
+        <p class="gallery-description">
+            Welcome to my personal gallery.
+            Here are some pictures of my interests and memories.
+        </p>
+
+
+        <!-- GALLERY GRID IMAGE AND VIDEO -->
+
+        <section class="gallery-grid">
+
+            <div class="gallery-item">
+                <img src="images/istanbul.jpg"
+                     alt="Gallery Image 1"
+                     onclick="openImage(this)">
+                <h3>My Memories- travel with family</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/hobby.jpg"
+                     alt="Gallery Image 2"
+                     onclick="openImage(this)">
+                <h3>My hobby-Badminton</h3>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/place.jpg"
+                     alt="Gallery Image 3"
+                     onclick="openImage(this)">
+                <h3>My Favourite Place-Macedonia</h3>
+            </div>
+
+            <div class="gallery-item">
+        <img src="images/leon.gif" alt="My GIF" onclick="openImage(this)">
+         <h3>My Favourite Game/Character- resident evil 4</h3>
+        </div>
+
+        <div class="gallery-item">
+        <video controls>
+        <source src="video/audi.mp4" type="video/mp4">
+        Your browser does not support video.
+         </video>
+         <h3>My Favourite Car-Audi RS7</h3>
+        </div>
+
+            <div class="gallery-item">
+        <img src="images/asta.gif" alt="My GIF" onclick="openImage(this)">
+         <h3>My Favourite Anime-Black Clover</h3>
+        </div>
+
+
+
+         
+          
+        </section>
+
+
+        <!-- IMAGE PREVIEW -->
+
+        <div class="image-preview" id="imagePreview">
+
+            <span class="close" onclick="closeImage()">&times;</span>
+
+            <img id="previewImage" src="" alt="Image Preview">
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        <p>&copy; 2026 My Personal Website. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/gallery.js"></script>
+
+</body>
+
+</html>

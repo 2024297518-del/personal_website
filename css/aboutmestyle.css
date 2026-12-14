@@ -1,0 +1,143 @@
+/* GENERAL ABOUT ME PAGE */
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* ABOUT ME HEADING */
+
+.about-heading {
+    text-align: center;
+    font-size: 35px;
+    color: navy;
+    margin: 40px 0;
+}
+
+/* INTRODUCTION SECTION */
+
+.about-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    padding: 30px 8%;
+}
+
+/* PROFILE IMAGE */
+
+.about-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+}
+
+/* INTRODUCTION TEXT */
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    color: navy;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    color: navy;
+    margin: 35px 0 20px;
+}
+
+/* PERSONAL INFORMATION CARDS */
+
+.about-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 5%;
+}
+
+/* CARD DESIGN */
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px 15px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: navy;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* HOBBIES AND SKILLS */
+
+.hobbies-skills {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 8%;
+}
+
+.hobbies-skills .card {
+    width: 300px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .about-intro {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .about-heading {
+        font-size: 28px;
+    }
+
+    .about-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hobbies-skills {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}

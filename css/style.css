@@ -1,0 +1,174 @@
+/* GENERAL STYLE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* NAVIGATION BAR */
+
+header {
+    background-color: #142d4e;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #91c8ff;
+}
+
+/* HOMEPAGE SECTION */
+
+.home {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+.home-content h3 {
+    font-size: 22px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.home-content h1 {
+    font-size: 40px;
+    color: black;
+    margin-bottom: 15px;
+}
+
+.home-content h1 span {
+    color: #356da5;
+}
+
+.home-content h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #142d4e;
+}
+
+.home-content p {
+    font-size: 16px;
+    font-family: verdana;
+    line-height: 1.8;
+    color: black;
+}
+
+/* HOMEPAGE BUTTONS */
+
+.home-buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #142d4e;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background-color: #356da5;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #142d4e;
+    border: 2px solid #142d4e;
+}
+
+.btn-outline:hover {
+    background-color: #142d4e;
+    color: white;
+}
+
+/* PROFILE IMAGE */
+
+.home-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #142d4e;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 40px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-image img {
+        width: 200px;
+        height: 200px;
+    }
+
+}

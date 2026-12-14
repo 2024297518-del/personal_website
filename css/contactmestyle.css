@@ -1,0 +1,101 @@
+/* CONTACT BANNER */
+.contact-banner {
+    background-color: lightblue;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* CONTACT BANNER HEADING */
+.contact-banner h1 {
+    color: navy;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* CONTACT BANNER PARAGRAPH */
+.contact-banner p {
+    color: darkslategray;
+    font-size: 18px;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+/* CONTACT INFORMATION AND FORM */
+.contact-info,
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px lightgray;
+}
+
+/* CONTACT HEADING */
+.contact-info h2,
+.contact-form h2 {
+    color: navy;
+    margin-bottom: 20px;
+}
+
+/* CONTACT INFORMATION TEXT */
+.contact-info p {
+    color: darkslategray;
+    margin-bottom: 15px;
+}
+
+/* FORM LAYOUT */
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* FORM LABEL */
+.contact-form label {
+    margin-bottom: 5px;
+    color: navy;
+}
+
+/* FORM INPUT AND TEXTAREA */
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+/* SUBMIT BUTTON */
+.contact-form button {
+    background-color: navy;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* BUTTON HOVER EFFECT */
+.contact-form button:hover {
+    background-color: teal;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 85%;
+    }
+}
